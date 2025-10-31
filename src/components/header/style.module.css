@@ -1,0 +1,17 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    nav {
+        ul {
+            display: flex;
+            gap: 10px;
+            li {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+        }
+    }
+}

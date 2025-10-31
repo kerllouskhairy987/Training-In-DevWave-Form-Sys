@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  padding: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  padding: 10px 30px;
+  background-color: rgba(0, 0, 0, 0.923);
+  color: white;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+a.active {
+  background-color: purple;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Start Page Not Found */
+.page-not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  gap: 20px;
+
+  h2 {
+    font-size: 50px;
+  }
+
+  p {
+    font-size: 20px;
+  }
+
+  div {
+    display: flex;
+    gap: 20px;
+
+    a {
+      padding: 10px 30px;
+      background-color: rgba(0, 0, 0, 0.923);
+      color: white;
+      border-radius: 10px;
+      display: inline-block;
+    }
+  }
+}
+
+/* End Page Not Found */
+
+
+/* Start From Page */
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: 50px auto;
+
+  div {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+
+    label {
+      font-weight: 500;
+      margin-bottom: 5px;
+    }
+
+    input {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    span {
+      color: red;
+      font-size: 14px;
+      margin-top: -2px;
+    }
+  }
+
+  button {
+    padding: 10px 30px;
+    background-color: rgba(0, 0, 0, 0.923);
+    color: white;
+    border-radius: 10px;
+    display: inline-block;
+    cursor: pointer;
+  }
+}
+
+/* End From Page */
+
+
+/* Start Home Page */
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-width: 500px;
+  margin: 50px auto;
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+
+    li {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+
+      span {
+        font-weight: 500;
+        margin-right: 10px;
+        color: blueviolet;
+      }
+    }
+  }
+}
+
+/* End Home Page */
+/* Start About Page */
+.about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-width: 500px;
+  margin: 50px auto;
+
+  h2 {
+    font-size: 30px;
+    text-align: center;
+    color: blueviolet;
+    text-align: center;
+  }
+}
+
+/* End About Page */
