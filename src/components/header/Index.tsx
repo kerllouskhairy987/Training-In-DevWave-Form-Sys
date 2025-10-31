@@ -1,5 +1,5 @@
 import { NavLink } from "react-router-dom"
-import "./style.module.css"
+import "./style.css"
 
 const Index = () => {
     const dataFromLocaleStorage = JSON.parse(localStorage.getItem("data") || '{}')
